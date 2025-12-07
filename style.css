@@ -1,0 +1,74 @@
+/* Hero Content Stacking */
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+/* Smooth Scrolling Behavior */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Overflow Control & Basic Layout */
+html, body {
+    overflow-x: hidden;
+    min-height: 100vh;
+    position: relative;
+}
+
+body {
+    background-color: white;
+    color: black;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex-grow: 1;
+    position: relative;
+    z-index: 10;
+}
+
+footer {
+    position: relative;
+    z-index: 10;
+}
+
+/* Consolidated Site Container */
+.site-container {
+    max-width: 80rem;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    width: 100%;
+}
+
+/* Section Padding */
+.section-padding {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+}
+
+/* Ensure sections take full width within the container */
+.section-content {
+    width: 100%;
+}
+
+/* Mobile Adjustments */
+@media (max-width: 640px) {
+    .site-container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+    
+    h1 {
+        font-size: 2.25rem;
+    }
+
+    .section-padding {
+        padding-top: 3rem;
+        padding-bottom: 4rem;
+    }
+}
